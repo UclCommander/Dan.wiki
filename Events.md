@@ -14,9 +14,9 @@ If you are extending/modifying Dan's core, the following function will work anyw
 ```php
 Event::listen('event', $function, $priority = 5);
 ```
-If will return an `Event` object.
+It will return an `Event` object.
 
-`$priority` is optional.
+`$priority` is optional. Default is `5`.
 
 
 ## Events 
@@ -101,3 +101,6 @@ Event::listen('irc.packet.nick', function(EventArgs $event) {
 
 * data    - The new nick.
 * user    - User object. The user that changed its username.
+
+
+//todo
