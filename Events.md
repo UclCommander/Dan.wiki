@@ -3,7 +3,7 @@
 There is two ways to listen for events. If you're creating a plugin it is VERY important you use the following code:
 
 ```php
-    $this->listenForEvent('event', $function, $priority = 5);
+$this->listenForEvent('event', $function, $priority = 5);
 ```
 
 If you don't use `listenForEvent`, the event will **continue to listen even after the plugin is unloaded.** This is a PHP limitation.
@@ -12,13 +12,14 @@ If you don't use `listenForEvent`, the event will **continue to listen even afte
 If you are extending/modifying Dan's core, the following function will work anywhere:
 
 ```php
-    Event::listen('event', $function, $priority = 5);
+Event::listen('event', $function, $priority = 5);
 ```
 If will return an `Event` object.
 
 `$priority` is optional.
 
-## Events
+
+## Events 
 The following events are available from the core.
 
 ### irc.packet.ping
